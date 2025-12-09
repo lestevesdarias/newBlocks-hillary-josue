@@ -1,0 +1,137 @@
+---
+
+const traerArticulos = await fetch("https://public-api.wordpress.com/wp/v2/sites/newblocksworld.wordpress.com/posts");
+const jsonArticulos = await traerArticulos.json();
+---
+
+<div id="articulos">
+{jsonArticulos?.map((articulo:any) => (
+    <a href={articulo?.slug}>
+        
+        <div class="articulosadentro1" style={"background: url(" + articulo?.jetpack_featured_media_url+")"}>
+        
+            <div class="articulosinfo">
+                
+                <h1 set:html={articulo?.title?.rendered}></h1>
+            
+            </div>
+
+        </div>
+
+    </a>
+
+
+))}
+
+
+<!--
+    
+
+    <a href="/2articulo">
+        
+        <div class="articulosadentro2">
+            
+            <div class="articulosinfo">
+                
+                <h1>¡A por todas! LEGO Ideas Se está preparando para una construcción al estilo del Viejo Oeste.</h1>
+            
+            </div>
+
+        </div>
+    
+    </a>
+
+    <a href="/3articulo">
+
+        <div class="articulosadentro3">
+        
+            <div class="articulosinfo">
+                
+                <h1>Hablemos de la franquicia de Jurassic World y los sets que han lanzado de LEGO</h1>
+            
+            </div>
+
+
+        </div>
+
+    </a>
+       -->  
+</div>
+
+<style>
+
+    #articulos{
+
+        max-width: 1200px;
+        margin: auto;
+
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 20px;
+
+    }
+
+    .articulosadentro1{
+
+       
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: left center;
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: repeat(2,1fr);
+
+        
+
+    }
+
+    .articulosadentro2{
+
+       
+        height: 300px;
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: repeat(2,1fr);
+        background-image: url(../images/articulo2.png);
+        background-size: cover;
+
+    }
+
+    .articulosadentro3{
+
+      
+        height: 300px;
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: repeat(2,1fr);
+        background-image: url(../images/articulo3.png);
+        background-size: cover;
+        background-position-x: 80%;
+
+    }
+
+    h1{
+
+        color: white;
+		font-family: 'Lato';
+        src: url("../Fonts/Lato-Black.ttf");
+        font-style: normal;
+		font-size: 20px;
+
+    }
+
+    .articulosinfo{
+
+        grid-row: 2/3;
+        margin-top: 75px;
+        padding-left: 20px;
+        padding-right: 20px;
+
+    }
+
+    a{
+        text-decoration: none;
+    }
+
+</style>

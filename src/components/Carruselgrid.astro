@@ -1,0 +1,371 @@
+---
+
+---
+ 
+
+
+<div id="estructuracarrusel">
+
+    <swiper-container class="mySwiper" pagination="true" pagination-clickable="true" navigation="true" space-between="30"
+    centered-slides="true" autoplay-delay="2500" autoplay-disable-on-interaction="false">
+      
+      <swiper-slide id="cabezal1">
+
+        <img id="setestrella1" src="../images/estrella de la muerte caja.jpg.png">
+
+        <a id="link1" href="/resena">
+			  <h1 id="h1cabezal1">EL <b>EXCLUSIVO</b> SET ESTRELLA 
+			  <br>DE LA MUERTE<br> 
+        <p id="pcabezal1">Es uno de los sets de LEGO Stars Wars más grandes
+        <br>jamás creados con nada más y nada menos que
+        <br>38 minifiguras Lego.</p></h1></a>
+
+        <img id="setestrella2" src="../images/estrella de la muerte caja.jpg2.png">
+
+      </swiper-slide>
+     
+      <swiper-slide id="cabezal2">
+
+        <a id="link2" href="/resena">
+			  <h1 id="h1cabezal2">Primera toma de contacto con los ocho sets de LEGO Minecraft de enero 2026<br> 
+        <p id="pcabezal2"><br> Hemos probado a fondo los ocho modelos. nuevos conjuntos para 
+        <br>que sepas qué merece la pena tu tiempo y dinero el año que viene…
+        </p></h1></a>
+
+        
+
+      </swiper-slide>
+     
+      <swiper-slide id="cabezal3">
+
+        <img id="setanillo1" src="../images/elseñordelosanillos1.png">
+
+        <a id="link3" href="/resena">
+			  <h1 id="h1cabezal3">RIVENDEL VS BARAD-DÛR: ¿A DÓNDE
+        <br>IR PRIMERO EN LEGO MIDDLE-EARTH?
+        <p id="pcabezal3">¿Te cuesta decidirte entre Rivendel y Barad-dûr para tu primer set LEGO 
+        <br>de El Señor de los Anillos, sobre todo ahora que ambos tienen descuento por 
+        <br>el Viernes Negro? Te ayudamos a elegir...
+        </p></h1></a>
+
+        <img id="setanillo2" src="../images/elseñordelosanillos2.png">
+
+      </swiper-slide>
+      
+      <swiper-slide id="cabezal4">
+
+        
+
+        <a id="link4" href="/resena">
+			  <h1 id="h1cabezal4">Nuevo libro de LEGO DC con contenido
+        <br>exclusivo Batman Minifigura
+        <br> disponible en 2026
+        <p id="pcabezal4"><br> DK Books ha presentado un nuevo LEGO DC El título llegará en 2026, 
+        <br>con contenido exclusivo. LEGO Batman minifigura...</p></h1></a>
+
+        <img id="setbatman" src="../images/batman1.png">
+
+      </swiper-slide>
+
+    </swiper-container>
+
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+
+
+
+  <style>
+    
+    #estructuracarrusel {
+      display: grid;
+      grid-template-columns: repeat(11,1fr);
+		  grid-template-rows: repeat(20,1fr);
+      
+    }
+
+    swiper-container {
+      width: 100%;
+      height: 400px;
+      grid-column: 1/12;
+		  grid-row: 1/20;
+      
+
+    }
+
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      
+    }
+
+    
+
+    swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  
+    #cabezal1{
+
+      width: 100%;
+      height: auto;
+      grid-column: 1/4;
+      grid-row: 1/3;
+      background-image: url(../images/fondo1.png);
+      background-size: cover;
+      background-position-y: 100%;
+      height: 80vh;
+      display: grid;
+      grid-template-columns: repeat(11,1fr);
+      grid-template-rows: repeat(6,1fr);
+
+    }
+
+    #cabezal2{
+
+      width: 100%;
+      height: auto;
+      grid-column: 1/4;
+      grid-row: 1/3;
+      background-image: url(../images/fondo2.png);
+      background-size: cover;
+      background-position-y: 210%;
+      height: 80vh;
+      display: grid;
+      grid-template-columns: repeat(11,1fr);
+      grid-template-rows: repeat(6,1fr);
+
+    }
+
+    #cabezal3{
+
+      width: 100%;
+      height: auto;
+      grid-column: 1/4;
+      grid-row: 1/3;
+      background-image: url(../images/fondo3opacity.png);
+      background-size: cover;
+      background-position-y: 50%;
+      height: 80vh;
+      display: grid;
+      grid-template-columns: repeat(15,1fr);
+      grid-template-rows: repeat(6,1fr);
+
+    }
+
+    #cabezal4{
+
+      width: 100%;
+      height: auto;
+      grid-column: 1/4;
+      grid-row: 1/3;
+      background-image: url(../images/fondo4.png);
+      background-size: cover;
+      background-position-y: 100%;
+      height: 80vh;
+      display: grid;
+      grid-template-columns: repeat(11,1fr);
+      grid-template-rows: repeat(6,1fr);
+
+    }
+
+    #link1{
+
+		grid-column: 4/9;
+		grid-row: 2/3;
+		text-decoration: none;
+
+	  }
+
+    b{
+
+      /* 1. Define el degradado como fondo */
+      background: linear-gradient(to right, rgb(215, 228, 255), rgb(169, 68, 236)); 
+      
+      /* 2. Recorta el fondo para que solo se muestre en el texto */
+      -webkit-background-clip: text; /* Para navegadores como Chrome y Safari */
+      background-clip: text;
+      
+      /* 3. Elimina el color de relleno para hacer el texto transparente */
+      -webkit-text-fill-color: transparent; /* Para navegadores como Chrome y Safari */
+      
+      /* Opcional: Para una alternativa en navegadores que no soporten el efecto */
+      color: black; 
+
+    }
+
+    #h1cabezal1{
+
+		text-align: center;
+		/*color: #f7da3c;*/
+		color: white;
+		font-family: 'Lato';
+    src: url("../Fonts/Lato-Black.ttf");
+    font-style: normal;
+		font-size: 40px;
+		width: 100%;
+		
+	  }
+
+    #link2{
+
+		grid-column: 2/6;
+		grid-row: 2/3;
+		text-decoration: none;
+
+	  }
+
+    #h1cabezal2{
+
+		text-align: left;
+		/*color: #f7da3c;*/
+		color: white;
+		font-family: 'Lato';
+    src: url("../Fonts/Lato-Black.ttf");
+    font-style: normal;
+		font-size: 30px;
+		width: 110%;
+		
+	  }
+    
+    #link3{
+
+		grid-column: 4/13;
+		grid-row: 2/3;
+		text-decoration: none;
+
+	  }
+
+    #h1cabezal3{
+
+		text-align: center;
+		/*color: #f7da3c;*/
+		color: white;
+		font-family: 'Lato';
+    src: url("../Fonts/Lato-Black.ttf");
+    font-style: normal;
+		font-size: 40px;
+		width: 100%;
+		
+	  }
+
+    #link4{
+
+		grid-column: 2/6;
+		grid-row: 2/3;
+		text-decoration: none;
+
+	  }
+
+    #h1cabezal4{
+
+		text-align: left;
+		/*color: #f7da3c;*/
+		color: white;
+		font-family: 'Lato';
+    src: url("../Fonts/Lato-Black.ttf");
+    font-style: normal;
+		font-size: 30px;
+		width: 110%;
+		
+	  }
+
+    #pcabezal1{
+
+		text-align: center ;
+		color: white;
+		font-family: 'Lato';
+    src: url("../Fonts/Lato-Bold.ttf");
+    font-style: normal;
+		font-size: 15px;
+
+	  }
+
+    #pcabezal2{
+
+		text-align: left ;
+		color: white;
+		font-family: 'Lato';
+    src: url("../Fonts/Lato-Bold.ttf");
+    font-style: normal;
+		font-size: 15px;
+
+	  }
+
+    #pcabezal3{
+
+		text-align: center ;
+		color: white;
+		font-family: 'Lato';
+    src: url("../Fonts/Lato-Bold.ttf");
+    font-style: normal;
+		font-size: 15px;
+
+	  }
+
+    #pcabezal4{
+
+		text-align: left ;
+		color: white;
+		font-family: 'Lato';
+    src: url("../Fonts/Lato-Bold.ttf");
+    font-style: normal;
+		font-size: 15px;
+
+	  }
+
+    #setestrella1 {
+
+		width: 100%;
+		height: auto;
+		display: grid;
+		grid-column: 2/4;
+		grid-row: 2/3;
+		
+    }
+
+    #setestrella2 {
+
+      width: 100%;
+      height: auto;
+      grid-column: 9/11;
+      grid-row: 2/3;
+      
+    }
+
+    #setanillo1 {
+
+		width: 100%;
+		height: auto;
+		display: grid;
+		grid-column: 2/4;
+		grid-row: 2/3;
+		
+    }
+
+    #setanillo2 {
+
+      width: 100%;
+      height: auto;
+      grid-column: 13/15;
+      grid-row: 2/3;
+      
+    }
+
+    #setbatman {
+
+      width: 90%;
+      height: auto;
+      grid-column: 7/11;
+      grid-row: 2/4;
+      
+    }
+
+  </style>

@@ -1,0 +1,293 @@
+---
+import Footer from "../components/Footer.astro";
+
+
+---
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        
+        <div id="estructura-principal">
+            
+            <div id="menu">
+
+                <div id="logo">
+                    
+                    <a href="/"><img src="../images/logolego.png"></a>
+                
+                </div>
+
+                
+
+                <div id="imglego">
+                    
+                    <div id="textodelego">
+
+                        <a href="/resena">RESEÑA</a>
+
+                    </div>
+                    
+                </div>
+
+                
+
+                <div id="imglego2">
+                    
+                    <div id="textodelego">
+
+                        <a href="/novedades">NOVEDADES</a>
+
+                    </div>
+                    
+                </div>
+
+
+                <div id="imglego3">
+                    
+                    <div id="textodelego">
+
+                        <a href="/ofertaslego">OFERTAS LEGO</a>
+
+                    </div>
+                    
+                </div>
+
+            
+                <div id="imglego4">
+                    
+                    <div id="textodelego">
+
+                        <a href="/clasicos">CLÁSICOS</a>
+
+                    </div>
+
+                </div>
+                </div>
+                 <slot/>
+            </div>
+  
+            
+        
+     
+           
+       
+
+    </body>
+
+    <style is:global>
+
+        body{
+
+            margin: 0;
+
+        }
+
+        @font-face {
+
+            font-family: 'Lato';
+            src: url(../Fonts/Lato-Bold.ttf);
+            font-style: normal;
+        }
+
+       #menu{
+
+            grid-column: 2/3; /* es para centrar el menu */
+            grid-row: 1/2;
+            background: whitesmoke;
+            border-radius: 20px;
+           
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            box-sizing: border-box;
+            z-index: 2;
+            
+       }
+
+       #menu a{
+
+            text-decoration: none;
+            color: black;
+            font-family: 'Lato';
+            src: url("../Fonts/Lato-Bold.ttf");
+            font-style: bold;
+
+       }
+
+        #menu a:hover{
+
+            color: white;
+       }
+
+       #menu img{
+
+        width: 250px;
+        height: auto;
+        margin-top: 10px;
+
+       }
+
+       #imglego{
+
+            
+           
+            
+            text-align: center;
+           
+            grid-column: 4/5;
+
+            a{
+                        background-image: url(../images/legoconfondo.png);
+                        display: block;
+                        width: 200px;
+                        height: 45px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 5px;
+                        margin-top: 10px;
+                        background-size: 100%;
+                        padding-top: 20px;
+                        box-sizing: border-box;
+
+                &:hover {
+                    background-image: url(../images/legoconfondorojo.png);
+                    color:white;
+                }
+            }
+		    
+
+       }
+
+       #imglego2{
+
+            
+           
+            
+            text-align: center;
+           
+            grid-column: 4/5;
+
+            a{
+                        background-image: url(../images/legoconfondo.png);
+                        display: block;
+                        width: 200px;
+                        height: 45px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 5px;
+                        margin-top: 10px;
+                        background-size: 100%;
+                        padding-top: 20px;
+                        box-sizing: border-box;
+
+                &:hover {
+                    background-image: url(../images/legoconfondoazul.png);
+                    color:white;
+                }
+            }
+		    
+
+       }
+
+       #imglego3{
+
+            
+           
+            
+            text-align: center;
+           
+            grid-column: 4/5;
+
+            a{
+                        background-image: url(../images/legoconfondo.png);
+                        display: block;
+                        width: 200px;
+                        height: 45px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 5px;
+                        margin-top: 10px;
+                        background-size: 100%;
+                        padding-top: 20px;
+                        box-sizing: border-box;
+
+                &:hover {
+                    background-image: url(../images/legoconfondonaranja.png);
+                    color:white;
+                }
+            }
+		    
+
+       }
+
+       #imglego4{
+
+            
+           
+            
+            text-align: center;
+           
+            grid-column: 4/5;
+
+            a{
+                        background-image: url(../images/legoconfondo.png);
+                        display: block;
+                        width: 200px;
+                        height: 45px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 5px;
+                        margin-top: 10px;
+                        background-size: 100%;
+                        padding-top: 20px;
+                        box-sizing: border-box;
+
+                &:hover {
+                    background-image: url(../images/legoconfondoverde.png);
+                    color:white;
+                }
+            }
+		    
+
+       }
+
+       #textodelego{
+
+        margin-top: -15px;
+        font-size: 15px;
+
+       }
+
+       #estructura-principal {
+            
+            display: grid;
+            grid-template-columns: 1fr 1200px 1fr;
+            grid-template-rows: 83px auto;
+            
+        }
+
+        .contenedor {
+            grid-column: 2/3;
+            
+        }
+
+        .full {
+            grid-column: 1/4;
+            
+        }
+
+    </style>
+
+</html>
+

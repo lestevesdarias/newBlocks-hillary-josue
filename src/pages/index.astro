@@ -1,0 +1,98 @@
+---
+import Articuloss from "../components/Articuloss.astro"
+import Carruselgrid from "../components/Carruselgrid.astro"
+import Layouts from "../layouts/Layouts.astro"
+import Footer from "../components/Footer.astro"
+
+---
+
+<head>
+    <title>NewBlocks</title>
+    <meta charset="UTF-8">
+</head>
+
+<Layouts>
+<div class="full">
+	<Carruselgrid></Carruselgrid>
+	
+</div>
+<div class="contenedor">
+	<Articuloss></Articuloss>
+	
+</div>
+
+<div class="full">
+	<Footer></Footer>
+	
+</div>
+</Layouts>
+
+<style>
+
+
+	#cabezal{
+
+		/*background: #1AA7A8;*/
+		grid-column: 1/4;
+		grid-row: 1/3;
+		background-image: url(../images/fondo3.png);
+		height: 80vh;
+		display: grid;
+		grid-template-columns: repeat(11,1fr);
+		grid-template-rows: repeat(6,1fr);
+	}
+
+	#link{
+
+		grid-column: 1/8;
+		grid-row: 4/5;
+		text-decoration: none;
+
+	}
+
+	#h1cabezal{
+
+		text-align: center;
+		/*color: #f7da3c;*/
+		color: white;
+		font-family: 'Lato';
+        src: url("../Fonts/Lato-Black.ttf");
+        font-style: normal;
+		font-size: 30px;
+		margin-top: 40px;
+		width: 110%;
+		margin-left: 200px;
+
+	}
+
+	#pcabezal{
+
+		text-align: center ;
+		color: white;
+		font-family: 'Lato';
+        src: url("../Fonts/Lato-Bold.ttf");
+        font-style: normal;
+		font-size: 14px;
+
+	}
+
+	#setestrella1 {
+
+		width: 100%;
+		height: auto;
+		display: grid;
+		grid-column: 2/4;
+		grid-row: 4/5;
+		
+	}
+
+	#setestrella2 {
+
+		width: 100%;
+		height: auto;
+		grid-column: 9/11;
+		grid-row: 4/5;
+		
+	}
+
+</style>

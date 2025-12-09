@@ -1,0 +1,166 @@
+---
+//import Layouts from "../layouts/Layouts.astro"
+
+const {slug} = Astro.params;
+
+const traerArticulos = await fetch("https://public-api.wordpress.com/wp/v2/sites/newblocksworld.wordpress.com/posts?slug="+slug);
+const [articulo] = await traerArticulos.json();
+
+import Layouts from "../layouts/Layouts.astro";
+
+
+---
+
+<Layouts>
+
+    <div class="contenedor">
+
+        <div id="titulo">
+
+
+            <h1 set:html={articulo?.title?.rendered}></h1>
+            
+        </div>
+
+        <div id="tituloimg">
+
+
+            
+            <img src={articulo?.jetpack_featured_media_url}>
+        </div>
+
+        <div class="meta-data">
+                <p>
+                    Fecha: {new Date(articulo?.date).toLocaleDateString('es-ES')}
+                </p>
+
+                <p>
+                    Autor: {articulo?._embedded?.author?.[0]?.name || 'Autor Desconocido'}
+                </p>
+
+                <p>
+                    Comentarios: {articulo?._links?.replies?.[0]?.count || articulo?.comment_count || '0'}
+                </p>
+                
+            </div>
+
+        <div id="parrafos" set:html={articulo?.content?.rendered}>
+            
+        </div>
+
+    </div>
+    </Layouts>
+
+<style>
+
+@font-face {
+  font-family: 'Lato';
+  src: url("../Fonts/Lato-Black.ttf");
+}
+
+@font-face {
+  font-family: 'Lato-Regular';
+  src: url("../Fonts/Lato-Regular.ttf");
+}
+
+#contenedor{
+
+    width: 80%;
+    height: auto; 
+
+}
+
+#titulo{
+
+    color: black;
+    font-family: 'Lato';
+    src: url("../Fonts/Lato-Black.ttf");
+    font-style: normal;
+	font-size: 20px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5%;
+    
+}
+
+#parrafos{
+
+    color: black;
+	font-family: 'Lato';
+    src: url("../Fonts/Lato-Regular.ttf");
+    font-style: normal;
+	font-size: 18px;
+    width: 80%; 
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 20px;
+    
+    
+}
+
+#parrafos img{
+
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    
+
+}
+
+#parrafos figure,
+#parrafos .wp-block-image {
+   
+    float: none !important; 
+    margin-left: auto !important;
+    margin-right: auto !important;
+    max-width: 100% !important; 
+    width: 100% !important; 
+    text-align: center;
+    
+}
+
+#parrafos figure img,
+#parrafos .wp-block-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+#parrafos .alignleft,
+#parrafos .alignright,
+#parrafos .aligncenter {
+    float: none !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center;
+}
+
+#tituloimg img{
+
+    width: 100%;
+    height: auto;
+    
+
+}
+
+.meta-data {
+   
+    margin-top: 20px; 
+    margin-bottom: 20px;
+    display: flex;
+    gap: 30px; 
+    font-size: 14px;
+    color: #666; 
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.meta-data p {
+
+    margin: 0;
+
+}
+
+</style>
